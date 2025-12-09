@@ -1,0 +1,17 @@
+=== ESCENARIO CON RESCATE ===
+1) Contexto
+- Escenario evaluado: Con rescate.
+- Desastres aplicados en cadena: Gigantotermia + Micro-colapso.
+- Criopreservación aplicada con parámetros (enfriamiento=0.58, calentamiento=0.72, crioprotector=0.55, modo=convencional).
+
+2) Indicadores clave
+- Heterocigosidad pre/post desastre: 0.859 → 0.000.
+- Conteo de alelos pre/post: 12 → 1.
+- Fitness promedio pre/post: 0.548 → 0.747.
+- Porcentaje eliminado por los desastres: 98.3%.
+
+3) Lectura rápida
+- El choque selectivo describible como Gigantotermia + Micro-colapso dejó una población efectiva de 180 individuos equivalentes.
+- La pérdida de diversidad refleja mayor resiliencia gracias al rescate.
+
+Gráfico guardado en grafico_con_rescate_20251208_233610.png

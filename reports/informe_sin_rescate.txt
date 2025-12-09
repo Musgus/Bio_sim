@@ -1,0 +1,17 @@
+=== ESCENARIO SIN RESCATE ===
+1) Contexto
+- Escenario evaluado: Sin rescate.
+- Desastres aplicados en cadena: Gigantotermia + Micro-colapso.
+- No se aplicó criopreservación en este experimento.
+
+2) Indicadores clave
+- Heterocigosidad pre/post desastre: 0.866 → 0.849.
+- Conteo de alelos pre/post: 13 → 12.
+- Fitness promedio pre/post: 0.561 → 0.555.
+- Porcentaje eliminado por los desastres: 31.7%.
+
+3) Lectura rápida
+- El choque selectivo describible como Gigantotermia + Micro-colapso dejó una población efectiva de 180 individuos equivalentes.
+- La pérdida de diversidad refleja la ausencia de un banco de respaldo.
+
+Gráfico guardado en grafico_sin_rescate_20251208_233419.png

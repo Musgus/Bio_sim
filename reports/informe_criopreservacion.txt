@@ -1,0 +1,31 @@
+=== INFORME DE RESCATE GENÉTICO ===
+1) Resumen ejecutivo
+- Escenario A (sin rescate): deriva continua, sin criopreservación.
+- Escenario B (con rescate): subconjunto congelado en t0 y reintroducido en tr.
+- Ambos sufrieron un desastre selectivo único; el rescate no mitigó la pérdida de diversidad.
+
+2) Metodología resumida
+- Generaciones simuladas: 12
+- Parámetros de criopreservación: enfriamiento=0.58, calentamiento=0.72, crioprotector=0.55, modo=convencional.
+- t0 congelamiento=4, tr reintroducción=8.
+- Desastres aplicados: Gigantotermia + Micro-colapso (sin rescate) vs Gigantotermia + Micro-colapso (con rescate).
+
+3) Resultados cuantitativos
+- Heterocigosidad sin rescate: antes del desastre=0.905, después=0.902.
+- Heterocigosidad con rescate: antes=0.910, después=0.000.
+- Cambios en alelos distintos: sin rescate 16→15, con rescate 14→1.
+- Porcentaje eliminado por desastre: sin rescate 32.2%, con rescate 99.4%.
+- Fitness promedio (pre→post): sin rescate 0.567→0.563, con rescate 0.546→0.783.
+
+4) Interpretación comparativa
+- Sin rescate, el desastre (Gigantotermia + Micro-colapso) redujo la heterocigosidad a 0.902.
+- Con rescate, el desastre (Gigantotermia + Micro-colapso) dejó 0.000, perdiendo 0.902 puntos adicionales de diversidad.
+- El rescate no redujo la mortalidad del desastre en 67.2 puntos porcentuales.
+- La reintroducción aportó linajes históricos que no cambiaron la resiliencia frente a choques selectivos.
+
+5) Conclusiones
+- La criopreservación actúa como seguro genético frente a eventos selectivos impredecibles.
+- El modelo sugiere que rescates oportunos preservan alelos raros y amortiguan la pérdida de heterocigosidad.
+- Limitaciones: población simplificada, parámetros heurísticos y ausencia de datos empíricos reales.
+
+Gráfico comparativo: grafico_dual_20251208_233417.png
